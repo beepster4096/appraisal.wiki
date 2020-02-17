@@ -13,13 +13,13 @@ The first line of an appraisal should be in the form of `<adjective> <noun>`.
 ## Items
 Normal items should have their JSON keys be `appraisal.item.minecraft.<name>`.
 
-## Block items
+### Block items
 Block items should have their JSON keys be `appraisal.block.minecraft.<name>`. This is for future block appraisal support.
 
 Stairs will automatically take the appraisal of their base block. Slabs and walls, however, will not. This is a Minecraft thing, all issues about it will be marked with `Minecraft`.
 
-## Filled buckets
+### Filled buckets
 Buckets should have their JSON keys be `appraisal.fluid.minecraft.<name>`. This is for future fluid support.
 
-## Spawn eggs
+### Spawn eggs
 Spawn eggs are not supported yet. Their JSON keys will likely be `appraisal.entity.minecraft.<name>` for future entity support.
